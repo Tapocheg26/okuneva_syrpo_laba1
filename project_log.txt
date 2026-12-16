@@ -1,1 +1,2 @@
 Step 1: Repository initialization and Git configuration. 
+Step 2: Verified commit history via git log. 
